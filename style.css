@@ -80,3 +80,4 @@ footer p{max-width:75ch;margin:0 0 8px}
 .ioshint{font-size:14px;background:rgba(255,255,255,.12);border-radius:10px;padding:8px 12px}
 footer a{color:var(--sea)}
 header p.sub{margin:4px 0 0;font:600 clamp(18px,3vw,22px)/1.2 Outfit,Inter,sans-serif;color:#fff}
+.chips button:first-child{position:sticky;left:0;z-index:1;box-shadow:8px 0 6px -2px var(--bg)}
