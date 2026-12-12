@@ -1,6 +1,6 @@
 # 🐠 Finde Nemo – Fische der Makadi Bay
 
-Eine Schnorchel-Checkliste fürs Handy: **77 Meeresbewohner** (Fische plus Krake, Sepia und Kalmar), die man an der Makadi Bay (Rotes Meer, Ägypten) beim Schnorcheln sehen kann – mit Fotos, Steckbrief und Warnhinweisen. Tippe auf **„Gesehen“**, wenn du einen Fisch entdeckt hast, und sieh, wie dein Fortschritt wächst.
+Eine Schnorchel-Checkliste fürs Handy: **88 Meeresbewohner** (Fische plus Krake, Sepia, Kalmar, Schildkröten, Seeigel und Riesenmuschel), die man an der Makadi Bay (Rotes Meer, Ägypten) beim Schnorcheln sehen kann – mit Fotos, Steckbrief und Warnhinweisen. Tippe auf **„Gesehen“**, wenn du einen Fisch entdeckt hast, und sieh, wie dein Fortschritt wächst.
 
 ### 👉 App öffnen: **https://murmelbieber.github.io/Finde-Nemo/**
 
@@ -22,7 +22,7 @@ Die App muss nicht aus einem App Store geladen werden. Sie wird direkt aus dem B
 2. Auf **„App installieren“** in der App tippen, oder im Menü **⋮** auf **„Zum Startbildschirm hinzufügen“** bzw. **„App installieren“**.
 
 ### Offline am Strand
-Beim ersten Öffnen mit Internet lädt die App **alle Fotos** (ca. 5 MB) auf das Handy. Wenn oben „✓ Offline bereit“ steht, funktioniert sie auch ohne Netz am Riff. Am besten also schon im Hotel-WLAN einmal öffnen.
+Beim ersten Öffnen mit Internet lädt die App **alle Fotos** (ca. 6 MB) auf das Handy. Wenn oben „✓ Offline bereit“ steht, funktioniert sie auch ohne Netz am Riff. Am besten also schon im Hotel-WLAN einmal öffnen.
 
 ### Wo werden meine Häkchen gespeichert?
 Nur auf deinem Gerät (im Browser-Speicher). Es gibt kein Konto und keine Datenübertragung. Jeder, der die App öffnet, hat seine eigene Liste. Wichtig: Auf dem iPhone sind Safari und die installierte App getrennt – hake am besten nur in der installierten App ab.
