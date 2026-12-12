@@ -9,9 +9,9 @@ let seen={};
 try{seen=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){}
 let view='all', grp='Alle';
 $('total').textContent=$('total2').textContent=D.length;
-const groups=['Alle',...new Set(D.map(f=>f.g))];
+const groups=[...new Set(D.map(f=>f.g))];
 const gEl=$('groups');
-gEl.innerHTML=groups.map((g,i)=>`<button id="g-${i}" aria-pressed="${g==='Alle'}" data-g="${esc(g)}">${esc(g)}</button>`).join('');
+gEl.innerHTML=groups.map((g,i)=>`<button id="g-${i}" aria-pressed="false" data-g="${esc(g)}">${esc(g)}</button>`).join('');
 const check='<svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
 const credit=p=>`Foto: <a href="${esc(p.u)}" target="_blank" rel="noopener">${esc(p.a)}</a>, ${esc(p.c)}`;
 $('grid').innerHTML=D.map((f,fi)=>{
@@ -72,7 +72,10 @@ document.querySelectorAll('.gal').forEach(g=>g.addEventListener('scroll',()=>{
 },{passive:true}));
 $('q').addEventListener('input',filter);
 document.querySelectorAll('.seg button').forEach(b=>b.addEventListener('click',()=>{view=b.dataset.f;document.querySelectorAll('.seg button').forEach(x=>x.setAttribute('aria-pressed',x===b));filter()}));
-gEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;grp=b.dataset.g;gEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));filter()});
+// Familie wählen; nochmal tippen wählt sie wieder ab (zurück zu „Alle“)
+function setGroup(g){grp=g;$('g-all').setAttribute('aria-pressed',g==='Alle');gEl.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.g===g));filter()}
+gEl.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;setGroup(grp===b.dataset.g?'Alle':b.dataset.g)});
+$('g-all').addEventListener('click',()=>{setGroup('Alle');gEl.scrollTo({left:0,behavior:'smooth'})});
 // Andere Tabs/Fenster derselben App synchron halten
 addEventListener('storage',e=>{if(e.key===KEY){try{seen=JSON.parse(e.newValue)||{}}catch(_){seen={}}paint()}});
 paint();
