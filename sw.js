@@ -1,6 +1,6 @@
 // Service Worker: speichert die komplette App inkl. aller Fotos für die Offline-Nutzung am Strand.
 // __VERSION__ wird beim Deployment durch die Commit-ID ersetzt, damit Updates ankommen.
-const CACHE='makadi-fische-__VERSION__';
+const CACHE='fischbingo-__VERSION__';
 importScripts('data.js');
 const CORE=['./','index.html','style.css','app.js','data.js','manifest.webmanifest',
  'fonts/inter.woff2','fonts/outfit.woff2',
@@ -11,7 +11,7 @@ self.addEventListener('install',e=>{
  e.waitUntil(caches.open(CACHE).then(c=>c.addAll([...CORE,...PICS])).then(()=>self.skipWaiting()));
 });
 self.addEventListener('activate',e=>{
- e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('makadi-fische-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
+ e.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('fischbingo-')&&k!==CACHE).map(k=>caches.delete(k)))).then(()=>self.clients.claim()));
 });
 self.addEventListener('fetch',e=>{
  const req=e.request;
