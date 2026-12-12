@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Finde Nemo – Fische der Makadi Bay</title>
+<meta name="description" content="Schnorchel-Checkliste mit Fotos der Rifffische der Makadi Bay im Roten Meer. Abhaken, welche Fische du gesehen hast, auch offline.">
+<meta name="theme-color" content="#0b86b0">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Finde Nemo">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+<link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="preload" href="fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="band">
+ <svg class="waves" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="#fff"/></svg>
+ <div class="wrap">
+  <h1>Finde Nemo</h1>
+  <p class="sub">Fische der Makadi Bay</p>
+  <p><span id="total">0</span> Arten, die man am Hausriff beim Schnorcheln oft sieht. Tippe auf „Gesehen“, wenn du einen entdeckt hast.</p>
+  <div class="prog"><b id="cnt">0</b><span>von <span id="total2">0</span> gesehen</span><div class="bar"><i id="barfill"></i></div></div>
+  <div class="save" id="save">Dein Fortschritt wird auf diesem Gerät gespeichert.</div>
+  <div class="appbar">
+   <button id="install" class="pill" hidden>App installieren</button>
+   <span id="offline" class="offline" hidden></span>
+  </div>
+  <p class="ioshint" id="ioshint" hidden>Auf dem iPhone: in Safari unten auf <b>Teilen</b> tippen, dann <b>„Zum Home-Bildschirm“</b>.</p>
+ </div>
+</header>
+<div class="tools band">
+ <div class="wrap">
+  <div class="row">
+   <input type="search" id="q" placeholder="Fisch suchen, z. B. Falter, Napoleon …" aria-label="Fisch suchen">
+   <div class="seg" role="group" aria-label="Anzeigen">
+    <button id="f-all" aria-pressed="true" data-f="all">Alle</button>
+    <button id="f-open" aria-pressed="false" data-f="open">Offen</button>
+    <button id="f-seen" aria-pressed="false" data-f="seen">Gesehen</button>
+   </div>
+  </div>
+  <div class="row"><div class="chips" id="groups" role="group" aria-label="Familie"></div></div>
+ </div>
+</div>
+<main class="band"><div class="wrap"><div class="grid" id="grid"></div><p class="empty" id="empty">Keine Fische passen zu deiner Auswahl.</p></div></main>
+<footer class="band"><div class="wrap">
+ <p>Die Auswahl umfasst häufige Arten des nördlichen Roten Meeres, die an den Riffen der Makadi Bay im Schnorchelbereich (bis etwa 10 m) vorkommen. Welche du siehst, hängt von Riff, Tageszeit und Glück ab.</p>
+ <p>Fische nie anfassen oder füttern, nicht auf Korallen stehen. Fotos von Wikimedia Commons, Fotograf und Lizenz stehen jeweils unter dem Bild. Nicht alle Fotos wurden im Roten Meer aufgenommen.</p>
+ <p><a href="https://github.com/Murmelbieber/Finde-Nemo" target="_blank" rel="noopener">Quellcode auf GitHub</a></p>
+</div></footer>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
