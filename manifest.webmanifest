@@ -1,0 +1,19 @@
+{
+  "name": "Finde Nemo – Fische der Makadi Bay",
+  "short_name": "Finde Nemo",
+  "description": "Schnorchel-Checkliste mit Fotos der Rifffische der Makadi Bay im Roten Meer.",
+  "lang": "de",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#063a52",
+  "theme_color": "#0b86b0",
+  "categories": ["travel", "education"],
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

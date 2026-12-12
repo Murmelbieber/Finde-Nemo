@@ -1,0 +1,27 @@
+name: Release mit ZIP erstellen
+
+on:
+  push:
+    tags: ['v*']
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ZIP packen
+        run: |
+          mkdir -p finde-nemo
+          cp -r index.html app.js data.js style.css sw.js manifest.webmanifest img icons fonts README.md finde-nemo/
+          sed -i "s/__VERSION__/${GITHUB_REF_NAME}/" finde-nemo/sw.js
+          zip -r finde-nemo-${GITHUB_REF_NAME}.zip finde-nemo
+      - name: Release veröffentlichen
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" "finde-nemo-${GITHUB_REF_NAME}.zip" \
+            --title "Finde Nemo $GITHUB_REF_NAME" \
+            --notes "Die App läuft direkt im Browser: https://murmelbieber.github.io/Finde-Nemo/ – das ZIP ist nur für alle, die sie selbst hosten wollen."
