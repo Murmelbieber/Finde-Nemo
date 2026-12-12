@@ -1,10 +1,10 @@
-# 🐠 Finde Nemo – Fische der Makadi Bay
+# 🐠 Fischbingo – Fische der Makadi Bay
 
 Eine Schnorchel-Checkliste fürs Handy: **88 Meeresbewohner** (Fische plus Krake, Sepia, Kalmar, Schildkröten, Seeigel und Riesenmuschel), die man an der Makadi Bay (Rotes Meer, Ägypten) beim Schnorcheln sehen kann – mit Fotos, Steckbrief und Warnhinweisen. Tippe auf **„Gesehen“**, wenn du einen Fisch entdeckt hast, und sieh, wie dein Fortschritt wächst.
 
-### 👉 App öffnen: **https://murmelbieber.github.io/Finde-Nemo/**
+### 👉 App öffnen: **https://murmelbieber.github.io/Fischbingo/**
 
-<img src="qr-teilen.png" alt="QR-Code zur App Finde Nemo" width="320">
+<img src="qr-teilen.png" alt="QR-Code zur App Fischbingo" width="320">
 
 Einfach den QR-Code mit der Handykamera scannen.
 
