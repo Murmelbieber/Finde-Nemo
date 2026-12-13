@@ -24,7 +24,14 @@
  <button data-lang="en" aria-pressed="false" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span></button>
  <button data-lang="ar" aria-pressed="false" title="العربية"><svg viewBox="0 0 9 6" aria-hidden="true"><rect width="9" height="2" fill="#ce1126"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#000"/><path d="M4.5 2.35 l.45 .5 -.15 .8 h-.6 l-.15 -.8z" fill="#c09300"/></svg><span>AR</span></button>
  <button data-lang="ru" aria-pressed="false" title="Русский"><svg viewBox="0 0 9 6" aria-hidden="true"><rect width="9" height="2" fill="#fff"/><rect y="2" width="9" height="2" fill="#0039a6"/><rect y="4" width="9" height="2" fill="#d52b1e"/></svg><span>RU</span></button>
+ <button id="share" class="sharebtn" data-ta="share" title="Teilen"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 13.5l6.8 4M15.4 6.5l-6.8 4"/></svg></button>
 </nav>
+<dialog id="qrdlg" class="qrdlg">
+ <img src="icons/qr-share.png" width="656" height="656" alt="QR-Code: murmelbieber.github.io/Fischbingo">
+ <h2 data-t="dl">Download Fischingo</h2>
+ <p class="qrurl">murmelbieber.github.io/Fischbingo</p>
+ <div class="qrbtns"><button id="sharelink" class="pill" data-t="sharelink"></button><button id="qrclose" class="pill ghost" data-t="close"></button></div>
+</dialog>
 <header class="band">
  <svg class="waves" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="#fff"/></svg>
  <div class="wrap">

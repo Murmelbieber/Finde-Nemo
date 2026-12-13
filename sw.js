@@ -5,7 +5,7 @@ importScripts('data.js');
 const CORE=['./','index.html','style.css','app.js','data.js','manifest.webmanifest',
  'fonts/inter.woff2','fonts/outfit.woff2',
  'i18n/ui.js','i18n/en.js','i18n/ar.js','i18n/ru.js',
- 'icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png'];
+ 'icons/icon.svg','icons/icon-192.png','icons/icon-512.png','icons/icon-maskable-512.png','icons/apple-touch-icon.png','icons/qr-share.png'];
 const PICS=self.FISCHE.flatMap(f=>f.pics.map(p=>p.f));
 
 self.addEventListener('install',e=>{

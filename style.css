@@ -93,3 +93,16 @@ header p.sub{margin:4px 0 0;font:600 clamp(18px,3vw,22px)/1.2 Outfit,Inter,sans-
 .tools{top:var(--lbh,52px)}
 .gal{direction:ltr}
 [dir=rtl] .chips button:first-child{left:auto;right:0}
+
+.langbar{gap:5px}
+.langbar .sharebtn{padding:4px 9px}
+.sharebtn svg{width:22px!important;height:22px!important;box-shadow:none!important;fill:#fff;stroke:#fff;stroke-width:2;stroke-linecap:round}
+@media (max-width:370px){.langbar button{padding:4px 7px;gap:4px}.langbar button span{font-size:12px}}
+.qrdlg{border:0;border-radius:20px;padding:22px;width:min(92vw,380px);text-align:center;background:#fff;color:#063a52;box-shadow:0 20px 60px rgba(0,0,0,.4)}
+.qrdlg::backdrop{background:rgba(3,30,45,.7)}
+.qrdlg img{width:100%;height:auto;display:block;border-radius:8px}
+.qrdlg h2{margin:14px 0 2px;font:700 24px/1.2 Outfit,Inter,sans-serif}
+.qrdlg .qrurl{margin:0 0 14px;color:#4a6572;font-size:14px;direction:ltr}
+.qrbtns{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.qrdlg .pill{background:#0b86b0;color:#fff}
+.qrdlg .pill.ghost{background:#e6f1f6;color:#063a52}
