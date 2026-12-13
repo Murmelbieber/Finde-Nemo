@@ -25,10 +25,10 @@
   <path d="M100 238 Q132 228 150 244" fill="none" stroke="#2e3a9e" stroke-width="8" stroke-linecap="round"/>
  </g>
  <path d="M84 258 L104 236 C118 160 180 120 250 122 C318 126 360 170 372 222 L372 302 C360 354 318 398 250 402 C180 404 120 364 104 282 Z" fill="none" stroke="#1d1d3a" stroke-width="9"/>
- <!-- fröhliches Gesicht: große Augen mit Glanzpunkt, Lächeln, rosa Bäckchen -->
- <ellipse cx="160" cy="300" rx="20" ry="12" fill="#ff7aa8" opacity=".75"/>
- <circle cx="140" cy="238" r="27" fill="#fff" stroke="#1d1d3a" stroke-width="6"/>
- <circle cx="133" cy="242" r="15" fill="#1d1d3a"/>
- <circle cx="127" cy="235" r="6" fill="#fff"/><circle cx="139" cy="249" r="3" fill="#fff"/>
- <path d="M92 270 Q118 316 158 282" fill="#c2185b" stroke="#1d1d3a" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+ <!-- fröhliches Gesicht: Auge mit Glanzpunkt, Lächeln, rosa Bäckchen -->
+ <ellipse cx="158" cy="294" rx="16" ry="9" fill="#ff7aa8" opacity=".5"/>
+ <circle cx="134" cy="246" r="18" fill="#fff" stroke="#1d1d3a" stroke-width="5"/>
+ <circle cx="130" cy="248" r="10" fill="#1d1d3a"/>
+ <circle cx="127" cy="244" r="3.5" fill="#fff"/>
+ <path d="M96 276 Q116 296 140 284" fill="none" stroke="#1d1d3a" stroke-width="6" stroke-linecap="round"/>
 </svg>
