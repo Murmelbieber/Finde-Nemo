@@ -1,5 +1,7 @@
 {
-const D=self.FISCHE;
+// Reihenfolge: Familien wie in data.js, innerhalb jeder Familie zuerst die Arten von der Hotel-Tafel
+const GO=[...new Set(self.FISCHE.map(f=>f.g))];
+const D=self.FISCHE.map((f,i)=>({f,i})).sort((x,y)=>GO.indexOf(x.f.g)-GO.indexOf(y.f.g)||(!!y.f.tafel-!!x.f.tafel)||x.i-y.i).map(x=>x.f);
 const KEY='makadi-fish-seen-v1';
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -22,7 +24,7 @@ $('grid').innerHTML=D.map((f,fi)=>{
  <div class="gal">${pics}</div>${vars}
  <div class="cred">${f.pics[0]?credit(f.pics[0]):''}</div>
  <div class="body">
-  <div class="fam">${esc(f.g)}</div>
+  <div class="fam">${esc(f.g)}${f.tafel?'<span class="tafel" title="Steht auf der Fischtafel am Cleopatra-Strand">Auf der Tafel</span>':''}</div>
   <h3>${esc(f.de)}</h3><div class="sci">${esc(f.sci)}</div>
   <p class="note">${esc(f.note)}</p>
   <details><summary>Steckbrief</summary>
