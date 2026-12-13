@@ -33,7 +33,8 @@ function render(){
  $('intro').textContent=U('intro').replace('{n}',D.length);
  $('of').textContent=U('of').replace('{n}',D.length);
  $('q').placeholder=U('search');$('q').setAttribute('aria-label',U('search_l'));
- document.querySelectorAll('#langbar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+ document.querySelectorAll('#langbar button[data-lang]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.lang===lang));
+ document.querySelectorAll('[data-ta]').forEach(el=>{el.title=U(el.dataset.ta);el.setAttribute('aria-label',U(el.dataset.ta))});
  if(!$('offline').hidden)$('offline').textContent=U('offline');
  gEl.innerHTML=groups.map((g,i)=>`<button id="g-${i}" aria-pressed="${g===grp}" data-g="${esc(g)}">${esc(GN(g))}</button>`).join('');
  $('grid').innerHTML=D.map((f,fi)=>{
@@ -62,7 +63,7 @@ function bindGal(){
   if(f.pics[i])card.querySelector('.cred').innerHTML=credit(f.pics[i]);
  },{passive:true}));
 }
-$('langbar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||b.dataset.lang===lang)return;lang=b.dataset.lang;try{localStorage.setItem(LKEY,lang)}catch(_){}render()});
+$('langbar').addEventListener('click',e=>{const b=e.target.closest('button');if(!b||!b.dataset.lang||b.dataset.lang===lang)return;lang=b.dataset.lang;try{localStorage.setItem(LKEY,lang)}catch(_){}render()});
 
 function paint(){
  let n=0;
@@ -125,4 +126,14 @@ if('serviceWorker' in navigator&&location.protocol!=='file:'){
 }
 // Browser bitten, die gespeicherten Daten nicht automatisch zu löschen
 navigator.storage?.persist?.().catch(()=>{});
+// Teilen: QR-Code mit Download-Link
+const APPURL='https://murmelbieber.github.io/Fischbingo/', dlg=$('qrdlg');
+$('share').addEventListener('click',()=>{dlg.showModal?dlg.showModal():dlg.setAttribute('open','')});
+$('qrclose').addEventListener('click',()=>dlg.close?dlg.close():dlg.removeAttribute('open'));
+dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+$('sharelink').addEventListener('click',async()=>{
+ const b=$('sharelink');
+ if(navigator.share){try{await navigator.share({title:'Fischingo',text:U('dl'),url:APPURL})}catch(_){}return}
+ try{await navigator.clipboard.writeText(APPURL);b.textContent=U('copied');setTimeout(()=>b.textContent=U('sharelink'),2000)}catch(_){prompt('',APPURL)}
+});
 }

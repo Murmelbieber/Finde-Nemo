@@ -32,6 +32,7 @@ Nur auf deinem Gerät (im Browser-Speicher). Es gibt kein Konto und keine Daten�
 - Suche und Filter nach Familie sowie „Offen“ / „Gesehen“
 - Steckbrief mit Größe, Lebensraum, Nahrung, Verhalten und Warnhinweisen (giftig, beißt …)
 - Datum, an dem du einen Fisch zuerst gesehen hast
+- 📤 Teilen-Knopf oben neben den Flaggen: zeigt einen QR-Code mit dem App-Link zum Weitergeben
 - 🇩🇪 🇬🇧 🇪🇬 🇷🇺 Vier Sprachen: Deutsch, Englisch, Arabisch und Russisch, umschaltbar über die Flaggen ganz oben (Deutsch ist voreingestellt, die Wahl wird gemerkt)
 - Hell- und Dunkelmodus, funktioniert komplett offline
 
