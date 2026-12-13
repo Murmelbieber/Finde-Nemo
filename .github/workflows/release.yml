@@ -24,4 +24,4 @@ jobs:
         run: |
           gh release create "$GITHUB_REF_NAME" "fischbingo-${GITHUB_REF_NAME}.zip" \
             --title "Fischingo $GITHUB_REF_NAME" \
-            --notes "Die App läuft direkt im Browser: https://murmelbieber.github.io/Fischbingo/ – das ZIP ist nur für alle, die sie selbst hosten wollen."
+            --notes "Die App läuft direkt im Browser: https://murmelbieber.github.io/Fischingo/ – das ZIP ist nur für alle, die sie selbst hosten wollen."

@@ -2,7 +2,7 @@
 
 Eine Schnorchel-Checkliste fürs Handy: **124 Meeresbewohner** (Fische plus Delfine, Dugong, Schildkröten, Kraken, Nacktschnecken, Korallen und mehr). Alle 80 Arten von der Fischtafel am Cleopatra-Strand stehen in ihrer Kategorie oben und sind mit „Auf der Tafel“ markiert, die man an der Makadi Bay (Rotes Meer, Ägypten) beim Schnorcheln sehen kann – mit Fotos, Steckbrief und Warnhinweisen. Tippe auf **„Gesehen“**, wenn du einen Fisch entdeckt hast, und sieh, wie dein Fortschritt wächst.
 
-### 👉 App öffnen: **https://murmelbieber.github.io/Fischbingo/**
+### 👉 App öffnen: **https://murmelbieber.github.io/Fischingo/**
 
 <img src="qr-teilen.png" alt="QR-Code zur App Fischingo" width="320">
 

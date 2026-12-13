@@ -127,7 +127,7 @@ if('serviceWorker' in navigator&&location.protocol!=='file:'){
 // Browser bitten, die gespeicherten Daten nicht automatisch zu löschen
 navigator.storage?.persist?.().catch(()=>{});
 // Teilen: QR-Code mit Download-Link
-const APPURL='https://murmelbieber.github.io/Fischbingo/', dlg=$('qrdlg');
+const APPURL='https://murmelbieber.github.io/Fischingo/', dlg=$('qrdlg');
 $('share').addEventListener('click',()=>{dlg.showModal?dlg.showModal():dlg.setAttribute('open','')});
 $('qrclose').addEventListener('click',()=>dlg.close?dlg.close():dlg.removeAttribute('open'));
 dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
