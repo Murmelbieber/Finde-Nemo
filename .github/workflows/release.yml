@@ -15,7 +15,7 @@ jobs:
       - name: ZIP packen
         run: |
           mkdir -p fischbingo
-          cp -r index.html app.js data.js style.css sw.js manifest.webmanifest img icons fonts README.md fischbingo/
+          cp -r index.html app.js data.js style.css sw.js manifest.webmanifest i18n img icons fonts README.md fischbingo/
           sed -i "s/__VERSION__/${GITHUB_REF_NAME}/" fischbingo/sw.js
           zip -r fischbingo-${GITHUB_REF_NAME}.zip fischbingo
       - name: Release veröffentlichen
@@ -23,5 +23,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           gh release create "$GITHUB_REF_NAME" "fischbingo-${GITHUB_REF_NAME}.zip" \
-            --title "Fischbingo $GITHUB_REF_NAME" \
+            --title "Fischingo $GITHUB_REF_NAME" \
             --notes "Die App läuft direkt im Browser: https://murmelbieber.github.io/Fischbingo/ – das ZIP ist nur für alle, die sie selbst hosten wollen."

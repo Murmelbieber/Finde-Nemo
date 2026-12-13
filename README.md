@@ -1,10 +1,10 @@
-# 🐠 Fischbingo – Fische der Makadi Bay
+# 🐠 Fischingo – Fische der Makadi Bay
 
 Eine Schnorchel-Checkliste fürs Handy: **124 Meeresbewohner** (Fische plus Delfine, Dugong, Schildkröten, Kraken, Nacktschnecken, Korallen und mehr). Alle 80 Arten von der Fischtafel am Cleopatra-Strand stehen in ihrer Kategorie oben und sind mit „Auf der Tafel“ markiert, die man an der Makadi Bay (Rotes Meer, Ägypten) beim Schnorcheln sehen kann – mit Fotos, Steckbrief und Warnhinweisen. Tippe auf **„Gesehen“**, wenn du einen Fisch entdeckt hast, und sieh, wie dein Fortschritt wächst.
 
 ### 👉 App öffnen: **https://murmelbieber.github.io/Fischbingo/**
 
-<img src="qr-teilen.png" alt="QR-Code zur App Fischbingo" width="320">
+<img src="qr-teilen.png" alt="QR-Code zur App Fischingo" width="320">
 
 Einfach den QR-Code mit der Handykamera scannen.
 
@@ -32,6 +32,7 @@ Nur auf deinem Gerät (im Browser-Speicher). Es gibt kein Konto und keine Daten�
 - Suche und Filter nach Familie sowie „Offen“ / „Gesehen“
 - Steckbrief mit Größe, Lebensraum, Nahrung, Verhalten und Warnhinweisen (giftig, beißt …)
 - Datum, an dem du einen Fisch zuerst gesehen hast
+- 🇩🇪 🇬🇧 🇪🇬 🇷🇺 Vier Sprachen: Deutsch, Englisch, Arabisch und Russisch, umschaltbar über die Flaggen ganz oben (Deutsch ist voreingestellt, die Wahl wird gemerkt)
 - Hell- und Dunkelmodus, funktioniert komplett offline
 
 ## 🛠 Technik
@@ -41,6 +42,7 @@ Reine statische Web-App (HTML, CSS, JavaScript) ohne Build-Schritt, als **Progre
 |---|---|
 | `index.html`, `style.css`, `app.js` | Die App |
 | `data.js` | Alle Fische mit Texten und Fotonachweisen – hier neue Arten ergänzen |
+| `i18n/` | Übersetzungen: `ui.js` (Oberfläche, Kategorien) und je eine Datei pro Sprache mit den Steckbriefen (`en.js`, `ar.js`, `ru.js`) |
 | `img/` | Fotos (500 px breit) |
 | `sw.js` | Service Worker: speichert App und Fotos für die Offline-Nutzung |
 | `manifest.webmanifest`, `icons/` | Name, Symbol und Farben der installierten App |
