@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Fischbingo – Fische der Makadi Bay</title>
+<title>Fischingo – Fische der Makadi Bay</title>
 <meta name="description" content="Schnorchel-Checkliste mit Fotos der Rifffische der Makadi Bay im Roten Meer. Abhaken, welche Fische du gesehen hast, auch offline.">
 <meta name="theme-color" content="#0b86b0">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Fischbingo">
+<meta name="apple-mobile-web-app-title" content="Fischingo">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
@@ -19,41 +19,51 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<nav class="langbar" id="langbar" aria-label="Sprache / Language">
+ <button data-lang="de" aria-pressed="true" title="Deutsch"><svg viewBox="0 0 5 3" aria-hidden="true"><rect width="5" height="1" fill="#000"/><rect y="1" width="5" height="1" fill="#d00"/><rect y="2" width="5" height="1" fill="#ffce00"/></svg><span>DE</span></button>
+ <button data-lang="en" aria-pressed="false" title="English"><svg viewBox="0 0 60 30" aria-hidden="true"><clipPath id="uk"><path d="M30,15 h30 v15 z v15 h-30 z h-30 v-15 z v-15 h30 z"/></clipPath><path d="M0,0 v30 h60 v-30 z" fill="#012169"/><path d="M0,0 L60,30 M60,0 L0,30" stroke="#fff" stroke-width="6"/><path d="M0,0 L60,30 M60,0 L0,30" clip-path="url(#uk)" stroke="#C8102E" stroke-width="4"/><path d="M30,0 v30 M0,15 h60" stroke="#fff" stroke-width="10"/><path d="M30,0 v30 M0,15 h60" stroke="#C8102E" stroke-width="6"/></svg><span>EN</span></button>
+ <button data-lang="ar" aria-pressed="false" title="العربية"><svg viewBox="0 0 9 6" aria-hidden="true"><rect width="9" height="2" fill="#ce1126"/><rect y="2" width="9" height="2" fill="#fff"/><rect y="4" width="9" height="2" fill="#000"/><path d="M4.5 2.35 l.45 .5 -.15 .8 h-.6 l-.15 -.8z" fill="#c09300"/></svg><span>AR</span></button>
+ <button data-lang="ru" aria-pressed="false" title="Русский"><svg viewBox="0 0 9 6" aria-hidden="true"><rect width="9" height="2" fill="#fff"/><rect y="2" width="9" height="2" fill="#0039a6"/><rect y="4" width="9" height="2" fill="#d52b1e"/></svg><span>RU</span></button>
+</nav>
 <header class="band">
  <svg class="waves" viewBox="0 0 1200 60" preserveAspectRatio="none" aria-hidden="true"><path d="M0 30 Q150 0 300 30 T600 30 T900 30 T1200 30 V60 H0Z" fill="#fff"/></svg>
  <div class="wrap">
-  <h1>Fischbingo</h1>
-  <p class="sub">Fische der Makadi Bay</p>
-  <p><span id="total">0</span> Arten, die man am Hausriff beim Schnorcheln oft sieht. Tippe auf „Gesehen“, wenn du einen entdeckt hast.</p>
-  <div class="prog"><b id="cnt">0</b><span>von <span id="total2">0</span> gesehen</span><div class="bar"><i id="barfill"></i></div></div>
-  <div class="save" id="save">Dein Fortschritt wird auf diesem Gerät gespeichert.</div>
+  <h1>Fischingo</h1>
+  <p class="sub" data-t="sub">Fische der Makadi Bay</p>
+  <p id="intro"></p>
+  <div class="prog"><b id="cnt">0</b><span id="of"></span><div class="bar"><i id="barfill"></i></div></div>
+  <div class="save" id="save" data-t="save"></div>
   <div class="appbar">
-   <button id="install" class="pill" hidden>App installieren</button>
+   <button id="install" class="pill" data-t="install" hidden></button>
    <span id="offline" class="offline" hidden></span>
   </div>
-  <p class="ioshint" id="ioshint" hidden>Auf dem iPhone: in Safari unten auf <b>Teilen</b> tippen, dann <b>„Zum Home-Bildschirm“</b>.</p>
+  <p class="ioshint" id="ioshint" data-th="ios" hidden></p>
  </div>
 </header>
 <div class="tools band">
  <div class="wrap">
   <div class="row">
-   <input type="search" id="q" placeholder="Fisch suchen, z. B. Falter, Napoleon …" aria-label="Fisch suchen">
+   <input type="search" id="q" placeholder="" aria-label="">
    <div class="seg" role="group" aria-label="Anzeigen">
-    <button id="f-all" aria-pressed="true" data-f="all">Alle</button>
-    <button id="f-open" aria-pressed="false" data-f="open">Offen</button>
-    <button id="f-seen" aria-pressed="false" data-f="seen">Gesehen</button>
+    <button id="f-all" aria-pressed="true" data-f="all" data-t="all"></button>
+    <button id="f-open" aria-pressed="false" data-f="open" data-t="open"></button>
+    <button id="f-seen" aria-pressed="false" data-f="seen" data-t="seen"></button>
    </div>
   </div>
-  <div class="row famrow" role="group" aria-label="Familie"><button class="chip" id="g-all" aria-pressed="true">Alle</button><div class="chips" id="groups"></div></div>
+  <div class="row famrow" role="group" aria-label="Familie"><button class="chip" id="g-all" aria-pressed="true" data-t="all"></button><div class="chips" id="groups"></div></div>
  </div>
 </div>
-<main class="band"><div class="wrap"><div class="grid" id="grid"></div><p class="empty" id="empty">Keine Fische passen zu deiner Auswahl.</p></div></main>
+<main class="band"><div class="wrap"><div class="grid" id="grid"></div><p class="empty" id="empty" data-t="empty"></p></div></main>
 <footer class="band"><div class="wrap">
- <p>Die Auswahl umfasst häufige Arten des nördlichen Roten Meeres, die an den Riffen der Makadi Bay im Schnorchelbereich (bis etwa 10 m) vorkommen. Welche du siehst, hängt von Riff, Tageszeit und Glück ab.</p>
- <p>Fische nie anfassen oder füttern, nicht auf Korallen stehen. Fotos von Wikimedia Commons, Fotograf und Lizenz stehen jeweils unter dem Bild. Nicht alle Fotos wurden im Roten Meer aufgenommen.</p>
- <p><a href="https://github.com/Murmelbieber/Fischbingo" target="_blank" rel="noopener">Quellcode auf GitHub</a></p>
+ <p data-t="f1"></p>
+ <p data-t="f2"></p>
+ <p><a href="https://github.com/Murmelbieber/Fischbingo" target="_blank" rel="noopener" data-t="src"></a></p>
 </div></footer>
 <script src="data.js"></script>
+<script src="i18n/ui.js"></script>
+<script src="i18n/en.js"></script>
+<script src="i18n/ar.js"></script>
+<script src="i18n/ru.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
